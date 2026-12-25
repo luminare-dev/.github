@@ -31,10 +31,10 @@ reused and improved.
 |---|---|---|
 | [lumen-hostdesk](https://github.com/luminare-dev/lumen-hostdesk) | Mobile companion app for KeyHelp server admins: status, clients, DNS and power actions¹ | MIT |
 | [lumen-console](https://github.com/luminare-dev/lumen-console) | Mobile app for Pterodactyl and Hydrodactyl panels, for users and admins | MIT |
-| [lumen-console-relay](https://github.com/luminare-dev/lumen-console-relay) | Self-hosted push notification relay watching game-server panels for Lumen Console | MIT |
-| [lumen-hypervisor-console](https://github.com/luminare-dev/lumen-hypervisor-console) | Self-service web console for Proxmox VE with pool-scoped guests and server-side tickets³ | MIT |
-| [lumen-watchdog](https://github.com/luminare-dev/lumen-watchdog) | Lightweight health watchdog for Linux mail and web servers with Discord and ntfy alerts | MIT |
-| [lumen-spamfilter](https://github.com/luminare-dev/lumen-spamfilter) | Configurable Rspamd rules and per-mailbox Sieve delivery for Linux mail servers | MIT |
+| [lumen-console-relay](https://github.com/luminare-dev/lumen-console-relay) | Self-hosted push notification relay watching game-server panels for Lumen Console | Apache-2.0 |
+| [lumen-hypervisor-console](https://github.com/luminare-dev/lumen-hypervisor-console) | Self-service web console for Proxmox VE with pool-scoped guests and server-side tickets³ | Apache-2.0 |
+| [lumen-watchdog](https://github.com/luminare-dev/lumen-watchdog) | Lightweight health watchdog for Linux mail and web servers with Discord and ntfy alerts | Apache-2.0 |
+| [lumen-spamfilter](https://github.com/luminare-dev/lumen-spamfilter) | Configurable Rspamd rules and per-mailbox Sieve delivery for Linux mail servers | Apache-2.0 |
 
 ## Infrastructure and organization
 
