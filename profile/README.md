@@ -18,7 +18,7 @@ reused and improved.
 |---|---|---|
 | [lumen-panel](https://github.com/luminare-dev/lumen-panel) | Light and dark themes with a command palette (Ctrl+K) and customizer, built on the server from the default theme, for the KeyHelp hosting panel¹ | MIT |
 | [lumen-mail](https://github.com/luminare-dev/lumen-mail) | Light and dark skin extending Elastic, with a command palette (Ctrl+K) and customizer, for Roundcube Webmail² | MIT |
-| [lumen-hydrodactyl-theme](https://github.com/luminare-dev/lumen-hydrodactyl-theme) | Light and dark theme with an in-panel appearance editor for Hydrodactyl | MIT |
+| [lumen-hydrodactyl-theme](https://github.com/luminare-dev/lumen-hydrodactyl-theme) | Light and dark theme with an in-panel appearance editor for Hydrodactyl | Apache-2.0 |
 | [lumen-pterodactyl-theme](https://github.com/luminare-dev/lumen-pterodactyl-theme) | Light and dark Blueprint theme with an in-panel customizer for Pterodactyl | MIT |
 | [lumen-chrome-theme](https://github.com/luminare-dev/lumen-chrome-theme) | Eight light and dark browser themes with a web customizer for Chrome | MIT |
 | [lumen-hypervisor-theme](https://github.com/luminare-dev/lumen-hypervisor-theme) | Update-safe light and dark theme with a web customizer for Proxmox VE³ | MIT |
