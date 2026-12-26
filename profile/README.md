@@ -25,7 +25,7 @@ reused and improved.
 | [lumen-editor-themes](https://github.com/luminare-dev/lumen-editor-themes) | Light and dark themes for 12 code editors, terminals and note apps | MIT |
 | [lumen-selfhosted-themes](https://github.com/luminare-dev/lumen-selfhosted-themes) | Light and dark themes for Home Assistant, Gitea, Forgejo, Jellyfin, Nextcloud and Uptime Kuma | MIT |
 
-Try the customizers in the browser, nothing to install: [KeyHelp](https://luminare-dev.github.io/lumen-panel/), [Roundcube](https://luminare-dev.github.io/lumen-mail/), [Chrome](https://luminare-dev.github.io/lumen-chrome-theme/) and [Proxmox VE](https://luminare-dev.github.io/lumen-hypervisor-theme/).
+Try all six theme customizers together in the browser at [luminare.tech/customizer](https://luminare.tech/customizer/), or open the standalone pages for [KeyHelp](https://luminare-dev.github.io/lumen-panel/), [Roundcube](https://luminare-dev.github.io/lumen-mail/), [Chrome](https://luminare-dev.github.io/lumen-chrome-theme/) and [Proxmox VE](https://luminare-dev.github.io/lumen-hypervisor-theme/).
 
 ## Apps and server tools
 
